@@ -1,0 +1,33 @@
+
+type: "service_account"
+project_id: "eternal-ship-469000-h9"
+private_key_id: "be41774a7b8ed7acb57b2ccb797b8489a7fdcd44"
+private_key: "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC1kBaYGeBhFMLh\nt0jG6kC1gf1IMuF1MolF1bDAXUsM9MfUc5vOvXe2PGOQvASEs25bAcMeGEEqZl1w\ngfP6xTor9SKpgaPSpKybLDTyRlt31gss6oMPR3rXQ2I1Aqnpxmb1322M8CuDr85k\nYYGoCUqWUX/kJNQta9Fv7wA4JLu+UEVagNDiB7hxxYsbWbhQLAgAOGNG6yV07MJ1\n806xVfq/JPNWEzF3vqdG07vIZKaUUEW6jIsILtaApyi0iU/XbqgurVtMcQFGQA8b\nTnReMOl550xKgrKIBxCFi77KpAkUWRrEKtrOZ2vxT/W31mRRjA2XJ03Rw+grjxxt\n4Nayt29/AgMBAAECggEAA5pW4HDPA44qadk9v/jBDPkF4itkTvOQRsr9RWv0g87N\nslkS8/DNkdez8BjTDCEVZQfta8j2bhV28Dcb9NN6Goo0RGHWsuTiqfegG1irEv8z\n3JHQxPpZpTDon32sin+N5n4nCd9wNZ5E/bfznzaD/OSkIY5biYU0tEBtZC/Sa+3a\nOAPeTUmZCJRpamsf2cProcLDFOZNCSk1NjMK6hKkFLOh2hTQaEcjVNMwVxaV211g\nAqXUiuffmvm4RngxmFDuyG2C27Ke0Hd0S5POsoF/6pMabz/XhhWI0k6IbvB63cZ4\n/zS/TWccWiacE0bZG/WvOxNYuC5BEK2QrxNYBN8HSQKBgQD2wxf1J1Z/rJeAx0Cb\nixE+EtX/olaJHibc7yRUuG9Zy7BB7US2Ux9dTMA8XFc4wKF0GJ/XwFXb2B0H4Qrf\nhztY6yU7JHY8OsTtZQ7Tv8zgZevEFXZqlFgcjt5QXvfyqobQu/ACbw1GVsnmbhP5\nPM4Cj2lSqo9XHNlfCEcAAy8iGQKBgQC8XCQx0b4/uS7UIWbpnIAvdwBj6AYbHbzd\n3iieN/rGez0StVj3I4fXttlL/YmNVRB60X6gCqUCXXoJKs1Dbh2jDMASiFcv6nTH\n8Xq52hhc65//CJq+qlina9SOgx028P0l+VHf6+sTJZqV9D6NkTDEgfgXZTeq9MyA\nvXziKK7BVwKBgQCyQPBXidk0VYsD3evP8L+95YFtLunwFzXft2i5Qpo9daSXmzxd\nsOIhVcYwVEw1lQGMihU9l5TuQMmH3YsrOdcnPoYgmRBIJfQHwU7aq9zl5PpRJWfr\nScn0p0f1KwVV6NWGh5yzRWGDhEJJEQ+gpcnzk4Fz0/3D4fUsbyBK5AHyUQKBgFfg\nKOaxMq/qBiXjW27bm5YJT75MbiTSb92Wmp6OAUn+DtUek93gzqxd2uyv4S91oxWZ\njRi/PpJm59tFA7RUuDDsbuN2hi6NlGP/jcENNdaL+v3xlrgjIu8gyG6gTs3mCkRg\nF8l++BHbtk4FP/Wt6fGTrRnFF/6C7LGXNZ8RWc5LAoGBAKJC7Wuvl19tNWeXOXos\n0JW28u+7PuD0yixcTStZ33xcODuUF8nAi3i+wk3MEKa9N+ekSkehp8fDqo7yjBR7\nz7xpub1Zb3GZBEKmgaKdkeCzxJW5JN7GFJH9SWdB+MJip41PJfNKmNQ+Q7BSu+tE\nOzvGZaCxhMRaaG71JXTcLzhr\n-----END PRIVATE KEY-----\n"
+client_email: "bot-planilha@eternal-ship-469000-h9.iam.gserviceaccount.com"
+client_id: "115999336764098657920"
+auth_uri: "https://accounts.google.com/o/oauth2/auth"
+token_uri: "https://oauth2.googleapis.com/token"
+auth_provider_x509_cert_url: "https://www.googleapis.com/oauth2/v1/certs"
+client_x509_cert_url: "https://www.googleapis.com/robot/v1/metadata/x509/bot-planilha%40eternal-ship-469000-h9.iam.gserviceaccount.com"
+universe_domain: "googleapis.com"
+
+[gcp_service_account]
+type = "service_account"
+project_id = "eternal-ship-469000-h9"
+private_key_id = "be41774a7b8ed7acb57b2ccb797b8489a7fdcd44"
+private_key = "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC1kBaYGeBhFMLh\nt0jG6kC1gf1IMuF1MolF1bDAXUsM9MfUc5vOvXe2PGOQvASEs25bAcMeGEEqZl1w\ngfP6xTor9SKpgaPSpKybLDTyRlt31gss6oMPR3rXQ2I1Aqnpxmb1322M8CuDr85k\nYYGoCUqWUX/kJNQta9Fv7wA4JLu+UEVagNDiB7hxxYsbWbhQLAgAOGNG6yV07MJ1\n806xVfq/JPNWEzF3vqdG07vIZKaUUEW6jIsILtaApyi0iU/XbqgurVtMcQFGQA8b\nTnReMOl550xKgrKIBxCFi77KpAkUWRrEKtrOZ2vxT/W31mRRjA2XJ03Rw+grjxxt\n4Nayt29/AgMBAAECggEAA5pW4HDPA44qadk9v/jBDPkF4itkTvOQRsr9RWv0g87N\nslkS8/DNkdez8BjTDCEVZQfta8j2bhV28Dcb9NN6Goo0RGHWsuTiqfegG1irEv8z\n3JHQxPpZpTDon32sin+N5n4nCd9wNZ5E/bfznzaD/OSkIY5biYU0tEBtZC/Sa+3a\nOAPeTUmZCJRpamsf2cProcLDFOZNCSk1NjMK6hKkFLOh2hTQaEcjVNMwVxaV211g\nAqXUiuffmvm4RngxmFDuyG2C27Ke0Hd0S5POsoF/6pMabz/XhhWI0k6IbvB63cZ4\n/zS/TWccWiacE0bZG/WvOxNYuC5BEK2QrxNYBN8HSQKBgQD2wxf1J1Z/rJeAx0Cb\nixE+EtX/olaJHibc7yRUuG9Zy7BB7US2Ux9dTMA8XFc4wKF0GJ/XwFXb2B0H4Qrf\nhztY6yU7JHY8OsTtZQ7Tv8zgZevEFXZqlFgcjt5QXvfyqobQu/ACbw1GVsnmbhP5\nPM4Cj2lSqo9XHNlfCEcAAy8iGQKBgQC8XCQx0b4/uS7UIWbpnIAvdwBj6AYbHbzd\n3iieN/rGez0StVj3I4fXttlL/YmNVRB60X6gCqUCXXoJKs1Dbh2jDMASiFcv6nTH\n8Xq52hhc65//CJq+qlina9SOgx028P0l+VHf6+sTJZqV9D6NkTDEgfgXZTeq9MyA\nvXziKK7BVwKBgQCyQPBXidk0VYsD3evP8L+95YFtLunwFzXft2i5Qpo9daSXmzxd\nsOIhVcYwVEw1lQGMihU9l5TuQMmH3YsrOdcnPoYgmRBIJfQHwU7aq9zl5PpRJWfr\nScn0p0f1KwVV6NWGh5yzRWGDhEJJEQ+gpcnzk4Fz0/3D4fUsbyBK5AHyUQKBgFfg\nKOaxMq/qBiXjW27bm5YJT75MbiTSb92Wmp6OAUn+DtUek93gzqxd2uyv4S91oxWZ\njRi/PpJm59tFA7RUuDDsbuN2hi6NlGP/jcENNdaL+v3xlrgjIu8gyG6gTs3mCkRg\nF8l++BHbtk4FP/Wt6fGTrRnFF/6C7LGXNZ8RWc5LAoGBAKJC7Wuvl19tNWeXOXos\n0JW28u+7PuD0yixcTStZ33xcODuUF8nAi3i+wk3MEKa9N+ekSkehp8fDqo7yjBR7\nz7xpub1Zb3GZBEKmgaKdkeCzxJW5JN7GFJH9SWdB+MJip41PJfNKmNQ+Q7BSu+tE\nOzvGZaCxhMRaaG71JXTcLzhr\n-----END PRIVATE KEY-----\n"
+client_email = "bot-planilha@eternal-ship-469000-h9.iam.gserviceaccount.com"
+client_id = "115999336764098657920"
+auth_uri = "https://accounts.google.com/o/oauth2/auth"
+token_uri = "https://oauth2.googleapis.com/token"
+auth_provider_x509_cert_url = "https://www.googleapis.com/v1/certs"
+client_x509_cert_url = "https://www.googleapis.com/robot/v1/metadata/x509/bot-planilha%40eternal-ship-469000-h9.iam.gserviceaccount.com"
+universe_domain = "googleapis.com"
+
+[smtp]
+provedor = "Outlook"
+email = "felipe@scaboraflow.com.br"
+senha = "fffhjqhsglnhmdpg"
+
+[planilha]
+nome = "DATABASE_CLIENTES"

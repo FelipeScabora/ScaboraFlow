@@ -1,0 +1,7 @@
+gspread
+oauth2client
+streamlit
+requests
+pandas
+dnspython
+plotly
